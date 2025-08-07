@@ -1,0 +1,66 @@
+{
+  "carousel": [
+    { "title": "Modèle 3", "subtitle": "La berline électrique la plus vendue" },
+    { "title": "Modèle X", "subtitle": "Utilité et performance réunies" }
+  ],
+  "buttons": {
+    "order": "Commander",
+    "learn": "En savoir plus",
+    "shopNow": "Acheter maintenant",
+    "viewNetwork": "Voir le réseau"
+  },
+  "blogCards": {
+    "chargingTitle": "Recharge",
+    "chargingDesc": "Allez partout, rechargez partout.",
+    "shopTitle": "Boutique Tesla",
+    "shopDesc": "Achetez des accessoires pour véhicules et des produits dérivés Tesla."
+  },
+  "card": {
+    "title": "Trouvez une borne de recharge",
+    "desc": "Consultez le réseau de Superchargeurs et bornes de recharge Tesla près de chez vous."
+  },
+  "badge": {
+    "label": "Superchargeurs"
+  },
+  "promo": {
+    "powerwallTitle": "Powerwall",
+    "powerwallDesc": "Gardez les lumières allumées lors des pannes",
+    "megapackTitle": "Megapack",
+    "megapackDesc": "Des batteries massives pour un soutien énergétique massif"
+  },
+  "slides": {
+    "newModelY": {
+      "title": "Nouveau Modèle Y",
+      "type": "Berline sportive",
+      "desc": "Paiement mensuel à partir de RM 1 640 avec un taux d’intérêt à partir de 0 %",
+      "buttons": {
+        "orderNow": "Commander maintenant",
+        "learnMore": "En savoir plus"
+      }
+    },
+    "model3": {
+      "title": "Modèle 3",
+      "type": "SUV intermédiaire",
+      "desc": "Profitez d’économies allant jusqu’à RM 55 000",
+      "buttons": {
+        "viewInventory": "Voir l’inventaire"
+      }
+    },
+    "modelY": {
+      "title": "Modèle Y",
+      "type": "SUV intermédiaire",
+      "desc": "Profitez d’économies allant jusqu’à RM 55 000",
+      "buttons": {
+        "viewInventory": "Voir l’inventaire"
+      }
+    },
+    "cybertruck": {
+      "title": "Cybertruck",
+      "type": "SUV intermédiaire",
+      "desc": "Profitez d’économies allant jusqu’à RM 55 000",
+      "buttons": {
+        "viewInventory": "Voir l’inventaire"
+      }
+    }
+  }
+}

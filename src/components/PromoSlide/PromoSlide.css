@@ -1,0 +1,51 @@
+.promo-slide {
+  position: relative;
+  width: 100%; /* Change this */
+  /* max-width: 900px;  */
+  flex: 1 1 0; /* Or control size with flex */
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+.promo-overlay {
+  width: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent 80%);
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.promo-content {
+  color: white;
+  max-width: 400px;
+}
+
+.promo-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 0 0 10px;
+}
+
+.promo-desc {
+  font-size: 16px;
+  margin: 0 0 20px;
+}
+
+.promo-button {
+  padding: 10px 20px;
+  background-color: #3b82f6;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.promo-button:hover {
+  background-color: #2563eb;
+}

@@ -1,0 +1,40 @@
+.badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.badge-top {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Increased spacing for balance */
+}
+
+.badge-value {
+  font-size: 48px; /* Enlarged for better visibility */
+  font-weight: bold;
+  color: #000;
+}
+
+.badge-icon {
+  background-color: #ff3b30;
+  width: 50px;           /* Fixed width */
+  height: 50px;          /* Fixed height */
+  border-radius: 50%;    /* Circular shape */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge-icon svg {
+  color: #fff;
+  width: 24px;           /* Larger icon width */
+  height: 24px;          /* Larger icon height */
+}
+
+.badge-label {
+  font-size: 18px;       /* Increased label font size */
+  color: #666;
+  margin-top: 6px;
+}

@@ -1,0 +1,66 @@
+{
+  "carousel": [
+    { "title": "Model 3", "subtitle": "Best-Selling Electric Sedan" },
+    { "title": "Model X", "subtitle": "Utility Meets Performance" }
+  ],
+  "buttons": {
+    "order": "Order Now",
+    "learn": "Learn More",
+    "shopNow": "Shop Now",
+    "viewNetwork": "View Network"
+  },
+  "blogCards": {
+    "chargingTitle": "Charging",
+    "chargingDesc": "Go Anywhere, Charge Everywhere.",
+    "shopTitle": "Tesla Shop",
+    "shopDesc": "Purchase vehicle accessories and Tesla branded merchandise."
+  },
+  "card": {
+    "title": "Find Your Charge",
+    "desc": "View the network of Tesla Superchargers and Destination Chargers available near you."
+  },
+  "badge": {
+    "label": "Superchargers"
+  },
+  "promo": {
+    "powerwallTitle": "Powerwall",
+    "powerwallDesc": "Keep Your Lights On During Outages",
+    "megapackTitle": "Megapack",
+    "megapackDesc": "Massive Batteries for Massive Energy Support"
+  },
+  "slides": {
+    "newModelY": {
+      "title": "New Model Y",
+      "type": "Sports Sedan",
+      "desc": "Monthly Payment Starts at RM 1,640 With Interest Rates Starting at 0%",
+      "buttons": {
+        "orderNow": "Order Now",
+        "learnMore": "Learn More"
+      }
+    },
+    "model3": {
+      "title": "Model 3",
+      "type": "Midsize SUV",
+      "desc": "Enjoy Savings up to RM 55,000",
+      "buttons": {
+        "viewInventory": "View Inventory"
+      }
+    },
+    "modelY": {
+      "title": "Model Y",
+      "type": "Midsize SUV",
+      "desc": "Enjoy Savings up to RM 55,000",
+      "buttons": {
+        "viewInventory": "View Inventory"
+      }
+    },
+    "cybertruck": {
+      "title": "Cybertruck",
+      "type": "Midsize SUV",
+      "desc": "Enjoy Savings up to RM 55,000",
+      "buttons": {
+        "viewInventory": "View Inventory"
+      }
+    }
+  }
+}
